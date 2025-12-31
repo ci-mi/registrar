@@ -10,6 +10,11 @@
 //         * simulating student course registration, viewing course enrollment lists
 //     [v1.2] Wei Gong open-src@qq.com   2025-12-12 18:07:17
 //         * simulating view student schedule
+
+
+
+//     [v0.1.2] 何志远 3270883879@qq.com   2025-12-31 11:40:11
+//         *
 import registrar;
 import std;
 
